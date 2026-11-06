@@ -1,12 +1,39 @@
-## Hi there 👋
-my name is Andres cassiani
-- I am currently learning programming in Riwi
-- I know a little bit about digital marketing
+# Andrés Cassiani
 
-  about me
+### Technology · Software Development · Innovation
 
-  -I like the topic of programming
-  -I like to listen to music in my free time
-  -I like to learn new things every day
+Apasionado por la tecnología, el desarrollo de software y la innovación. Me interesa transformar ideas en soluciones prácticas, resolver problemas y explorar nuevas herramientas que permitan optimizar procesos.
 
-  ![This is an alt text.](https://it.egovaleo.com/wp-content/uploads/2023/10/python.png)
+
+### ABOUT ME
+
+- Interés en el desarrollo de software y las nuevas tecnologías.
+- Conocimientos fundamentales en HTML, CSS y Git.
+- Explorando la inteligencia artificial y la automatización.
+- Pensamiento lógico y orientación a la resolución de problemas.
+- En constante aprendizaje y evolución profesional.
+
+### TECHNOLOGIES & TOOLS
+
+**Development**
+- HTML
+- CSS
+
+**Tools**
+- Git
+- GitHub
+
+**Areas of Interest**
+- Artificial Intelligence
+- Process Automation
+- Software Development
+
+
+### MY APPROACH
+
+Learn. Build. Improve.
+
+Cada proyecto es una oportunidad para adquirir conocimientos, experimentar y desarrollar soluciones que generen valor.
+
+
+
